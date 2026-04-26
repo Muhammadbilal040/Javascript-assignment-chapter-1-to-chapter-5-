@@ -1,0 +1,65 @@
+body{
+        background-color: #20065e;
+}
+
+
+h1{
+    text-align: center;
+    color: #ffffff;
+}
+
+h3{
+    font-size: 30px;
+    color:#4da6ff;
+}
+
+.heading{
+    color: #00ffcc;
+}
+
+.Ans{
+    color: #dcdcdc;
+}
+
+.example{
+    color: white;
+}
+
+
+
+.text {
+  font-size: 20px;
+  font-weight: bold;
+  display: inline-block;
+  align-items: center;
+  color: white;
+}
+
+.image{
+    display: flex;
+    gap: 20px;
+    width: 45%;
+    text-align: center;
+
+}
+
+.image p{
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+}
+
+.image img{
+    width: 500px;
+    border-radius: 5px;
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+
+
+}
